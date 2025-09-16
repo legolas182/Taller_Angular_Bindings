@@ -1,0 +1,20 @@
+.padre-container {
+  padding: 1rem;
+  border: 2px solid #1976d2;
+  border-radius: 8px;
+  background: #e3f2fd;
+}
+
+button {
+  margin-left: 8px;
+  padding: 6px 12px;
+  background: #1976d2;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0d47a1;
+}

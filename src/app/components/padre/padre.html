@@ -1,0 +1,16 @@
+<div class="padre-container">
+  <h2>Gestión de Tareas</h2>
+
+  <input [(ngModel)]="nuevaTarea" placeholder="Escribe una tarea" />
+  <button (click)="agregarTarea()">Agregar tarea</button>
+
+  <p *ngIf="tarea">
+    {{ tarea.estadoTexto() }}: {{ tarea.nombre }}
+  </p>
+
+  <app-hijo
+    *ngIf="tarea"
+    [tarea]="tarea"
+    (tareaCompletada)="marcarComoCompletada()">
+  </app-hijo>
+</div>
